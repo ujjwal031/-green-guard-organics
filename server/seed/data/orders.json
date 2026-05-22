@@ -1,0 +1,4 @@
+[
+  { "customerEmail": "customer1@test.com", "productName": "Organic Tomatoes", "quantity": 2, "area": "Andheri West", "daysFromNow": 1 },
+  { "customerEmail": "customer2@test.com", "productName": "Organic Tomatoes", "quantity": 2, "area": "Andheri West", "daysFromNow": 1 }
+]

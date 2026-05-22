@@ -1,0 +1,10 @@
+[
+  { "name": "Admin User", "email": "admin@greenguard.com", "password": "admin123", "phone": "9999999999", "role": "admin", "city": "Mumbai", "area": "Central", "isActive": true },
+  { "name": "Rahul Sharma", "email": "customer1@test.com", "password": "customer123", "role": "customer", "phone": "9876543210", "address": "12 MG Road", "city": "Mumbai", "area": "Andheri West" },
+  { "name": "Priya Patel", "email": "customer2@test.com", "password": "customer123", "role": "customer", "phone": "9876543211", "address": "45 Link Road", "city": "Mumbai", "area": "Andheri West" },
+  { "name": "Amit Kumar", "email": "customer3@test.com", "password": "customer123", "role": "customer", "phone": "9876543212", "address": "78 Bandra St", "city": "Mumbai", "area": "Bandra" },
+  { "name": "Village Farmer One", "email": "farmer1@test.com", "password": "farmer123", "role": "farmer", "phone": "9876500001", "address": "Village Road 1", "city": "Nashik", "area": "Route A", "assignedProductNames": ["Organic Tomatoes", "Green Spinach"] },
+  { "name": "Village Farmer Two", "email": "farmer2@test.com", "password": "farmer123", "role": "farmer", "phone": "9876500002", "address": "Village Road 2", "city": "Nashik", "area": "Route B", "assignedProductNames": ["Red Apples"] },
+  { "name": "Driver One", "email": "driver1@test.com", "password": "driver123", "role": "driver", "phone": "9876600001", "city": "Mumbai", "area": "Central", "assignedRoute": "Route A" },
+  { "name": "Driver Two", "email": "driver2@test.com", "password": "driver123", "role": "driver", "phone": "9876600002", "city": "Mumbai", "area": "West", "assignedRoute": "Route B" }
+]

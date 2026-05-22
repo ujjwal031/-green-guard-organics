@@ -1,0 +1,12 @@
+[
+  { "name": "Organic Tomatoes", "category": "vegetable", "description": "Fresh farm tomatoes", "price": 60, "unit": "kg", "image": "https://images.unsplash.com/photo-1546094096-0df4bc3a5c4c?w=400", "isAvailable": true },
+  { "name": "Green Spinach", "category": "vegetable", "description": "Leafy green spinach", "price": 40, "unit": "kg", "image": "https://images.unsplash.com/photo-1576045057995-568f588fb828?w=400", "isAvailable": true },
+  { "name": "Fresh Carrots", "category": "vegetable", "description": "Sweet orange carrots", "price": 50, "unit": "kg", "image": "https://images.unsplash.com/photo-1447175008436-170170753d52?w=400", "isAvailable": true },
+  { "name": "Red Apples", "category": "fruit", "description": "Crisp red apples", "price": 120, "unit": "kg", "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400", "isAvailable": true },
+  { "name": "Bananas", "category": "fruit", "description": "Ripe yellow bananas", "price": 45, "unit": "kg", "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11d08a?w=400", "isAvailable": true },
+  { "name": "Mangoes", "category": "fruit", "description": "Seasonal alphonso mangoes", "price": 150, "unit": "kg", "image": "https://images.unsplash.com/photo-1553279768-865e3e392556?w=400", "isAvailable": true },
+  { "name": "Marigold Flowers", "category": "flower", "description": "Bright marigold bunches", "price": 80, "unit": "bunch", "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400", "isAvailable": true },
+  { "name": "Rose Bouquet", "category": "flower", "description": "Fresh red roses", "price": 200, "unit": "bunch", "image": "https://images.unsplash.com/photo-1518895949257-7621f3d86d56?w=400", "isAvailable": true },
+  { "name": "Potatoes", "category": "vegetable", "description": "Farm fresh potatoes", "price": 35, "unit": "kg", "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400", "isAvailable": true },
+  { "name": "Oranges", "category": "fruit", "description": "Juicy navel oranges", "price": 90, "unit": "kg", "image": "https://images.unsplash.com/photo-1547514704-4ce7f7f3d29e?w=400", "isAvailable": true }
+]

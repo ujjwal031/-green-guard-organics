@@ -1,0 +1,4 @@
+[
+  { "farmerEmail": "farmer1@test.com", "productName": "Organic Tomatoes", "maxDailyQuantity": 100, "areaPreference": "Andheri West" },
+  { "farmerEmail": "farmer1@test.com", "productName": "Green Spinach", "maxDailyQuantity": 50, "areaPreference": "Andheri West" }
+]
