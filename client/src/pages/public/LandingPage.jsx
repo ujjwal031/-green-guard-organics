@@ -13,7 +13,7 @@ export default function LandingPage() {
               <Leaf className="w-4 h-4" /> Farm to City, Fresh & Organic
             </span>
             <h1 className="font-display text-4xl sm:text-6xl font-bold leading-tight">
-              Green Guard Organics
+              Green Cart Organics
             </h1>
             <p className="mt-6 text-organic-100 text-lg">
               Connecting village farmers with city customers through smart bulk logistics.
@@ -78,7 +78,7 @@ export default function LandingPage() {
       </section>
 
       <footer className="bg-organic-900 text-organic-200 py-8 text-center text-sm">
-        © 2026 Green Guard Organics. Farm to City Freshness.
+        © 2026 Green Cart Organics. Farm to City Freshness.
       </footer>
     </div>
   );

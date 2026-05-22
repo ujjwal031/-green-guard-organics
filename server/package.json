@@ -1,7 +1,7 @@
 {
-  "name": "green-guard-organics-server",
+  "name": "green-cart-organics-server",
   "version": "1.0.0",
-  "description": "Green Guard Organics API",
+  "description": "Green Cart Organics API",
   "main": "server.js",
   "type": "module",
   "engines": {

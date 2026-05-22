@@ -11,7 +11,7 @@ export default function Sidebar({ links }) {
       <div className="p-6 border-b border-organic-100">
         <Link to="/" className="flex items-center gap-2">
           <Leaf className="w-7 h-7 text-organic-600" />
-          <span className="font-display font-bold text-organic-800">Green Guard</span>
+          <span className="font-display font-bold text-organic-800">Green Cart</span>
         </Link>
         <p className="text-xs text-gray-500 mt-2 capitalize">{user?.role} Portal</p>
       </div>

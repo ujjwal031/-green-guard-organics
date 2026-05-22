@@ -87,7 +87,7 @@ export default function LoginPage() {
                 className="input-field mt-1"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="admin@greenguard.com"
+                placeholder="admin@greencartorganics.com"
               />
             </div>
             <div>

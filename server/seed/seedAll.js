@@ -82,7 +82,7 @@ export const runSeedAll = async () => {
   console.log('Seeded orders from orders.json');
 
   console.log('\n--- Local seed complete ---');
-  console.log('Admin: admin@greenguard.com / admin123');
+  console.log('Admin: admin@greencartorganics.com / admin123');
   console.log('Customer: customer1@test.com / customer123');
   console.log('Farmer: farmer1@test.com / farmer123');
   console.log('Driver: driver1@test.com / driver123');

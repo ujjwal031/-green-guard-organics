@@ -57,7 +57,7 @@ const startServer = async () => {
 
   app.get('/', (req, res) => {
     res.json({
-      message: 'Green Guard Organics API',
+      message: 'Green Cart Organics API',
       mode: process.env.USE_LOCAL_DB === 'true' ? 'local-memory' : 'mongodb',
     });
   });
