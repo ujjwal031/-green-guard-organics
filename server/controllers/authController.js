@@ -37,10 +37,17 @@ export const register = async (req, res) => {
   }
 };
 
+const LEGACY_EMAIL_ALIASES = {
+  'admin@greencartorganics.com': 'admin@greenguard.com',
+};
+
 export const login = async (req, res) => {
   try {
     const { email, password, role } = req.body;
-    const user = await User.findOne({ email });
+    let user = await User.findOne({ email });
+    if (!user && LEGACY_EMAIL_ALIASES[email]) {
+      user = await User.findOne({ email: LEGACY_EMAIL_ALIASES[email] });
+    }
 
     if (!user || !(await user.matchPassword(password))) {
       return res.status(401).json({ message: 'Invalid email or password' });

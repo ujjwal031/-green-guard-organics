@@ -1,3 +1,4 @@
+// Production DB may still have admin@greenguard.com until API redeploys — login supports both emails
 export const demoAccounts = [
   { role: 'admin', label: 'Admin', email: 'admin@greencartorganics.com', password: 'admin123', color: 'bg-organic-700' },
   { role: 'customer', label: 'Customer', email: 'customer1@test.com', password: 'customer123', color: 'bg-organic-600' },

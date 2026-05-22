@@ -79,7 +79,7 @@ npm run dev
 
 ## Deploy on Render
 
-1. [dashboard.render.com](https://dashboard.render.com) ’ **New** ’ **Blueprint** ’ repo `ujjwal031/-green-guard-organics`
+1. [dashboard.render.com](https://dashboard.render.com) ï¿½ **New** ï¿½ **Blueprint** ï¿½ repo `ujjwal031/-green-guard-organics`
 2. When prompted, paste env vars from `render.env.template` (use your Atlas `MONGO_URI` with `/green_cart_organics`)
 3. After deploy, set `CLIENT_URL` = frontend URL and `VITE_API_URL` = `https://YOUR-API.onrender.com/api`, then **redeploy both**
 4. API health: `https://YOUR-API.onrender.com/api/health`
@@ -106,10 +106,10 @@ npm run seed
 ## Workflow (Admin)
 
 1. Customers place orders (seed creates 2 tomato orders in Andheri West)
-2. Admin ’ Bulk Demands ’ Generate bulk demands for delivery date
+2. Admin ï¿½ Bulk Demands ï¿½ Generate bulk demands for delivery date
 3. Assign farmers to each bulk demand
 4. Farmers prepare and mark loaded
-5. Admin ’ Pickups ’ Create pickup trip with driver + farms
-6. Driver completes pickup ’ produce at distribution center
-7. Admin ’ Distribution ’ Split & assign delivery trip
+5. Admin ï¿½ Pickups ï¿½ Create pickup trip with driver + farms
+6. Driver completes pickup ï¿½ produce at distribution center
+7. Admin ï¿½ Distribution ï¿½ Split & assign delivery trip
 8. Driver delivers to customers

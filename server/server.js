@@ -4,6 +4,7 @@ import cors from 'cors';
 import mongoose from 'mongoose';
 import connectDB from './config/db.js';
 import { runSeedAll } from './seed/seedAll.js';
+import { ensureSeedUsers } from './seed/ensureUsers.js';
 import { notFound, errorHandler } from './middleware/errorMiddleware.js';
 
 import authRoutes from './routes/authRoutes.js';
@@ -24,6 +25,7 @@ const startServer = async () => {
 
   if (process.env.AUTO_SEED !== 'false') {
     await runSeedAll();
+    await ensureSeedUsers();
   }
 
   const app = express();
