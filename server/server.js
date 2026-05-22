@@ -1,6 +1,7 @@
 import express from 'express';
 import dotenv from 'dotenv';
 import cors from 'cors';
+import mongoose from 'mongoose';
 import connectDB from './config/db.js';
 import { runSeedAll } from './seed/seedAll.js';
 import { notFound, errorHandler } from './middleware/errorMiddleware.js';
@@ -56,6 +57,10 @@ const startServer = async () => {
       message: 'Green Guard Organics API',
       mode: process.env.USE_LOCAL_DB === 'true' ? 'local-memory' : 'mongodb',
     });
+  });
+
+  app.get('/api/health', (req, res) => {
+    res.json({ ok: true, db: mongoose.connection.readyState === 1 ? 'connected' : 'disconnected' });
   });
 
   app.use('/api/auth', authRoutes);
