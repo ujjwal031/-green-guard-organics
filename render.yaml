@@ -1,5 +1,4 @@
-# Render Blueprint: https://dashboard.render.com → New → Blueprint
-# Paste MONGO_URI in dashboard only — never commit real passwords to GitHub
+# Render Blueprint — only MONGO_URI must be set manually in dashboard
 
 services:
   - type: web
@@ -22,7 +21,10 @@ services:
       - key: MONGO_URI
         sync: false
       - key: CLIENT_URL
-        sync: false
+        fromService:
+          type: web
+          name: green-guard-web
+          envVarKey: RENDER_EXTERNAL_URL
 
   - type: web
     name: green-guard-web
@@ -32,7 +34,10 @@ services:
     staticPublishPath: dist
     envVars:
       - key: VITE_API_URL
-        sync: false
+        fromService:
+          type: web
+          name: green-guard-api
+          envVarKey: RENDER_EXTERNAL_URL
     routes:
       - type: rewrite
         source: /*
